@@ -94,5 +94,5 @@ Marcus doesn't flinch. His expression softens into an amused smirk. He looks Mar
 **Cross-References:**
 - [Office and Professional Confidence](05_OFFICE_AND_PROFESSIONAL_CONFIDENCE.md)
 - [Talking to Men](02_TALKING_TO_MEN.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [The Conversation and Dialogue Library](12_CONVERSATION_AND_DIALOGUE_LIBRARY.md)

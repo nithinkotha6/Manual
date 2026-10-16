@@ -125,6 +125,6 @@ This treats the high-status person's calendar as a public utility.
 **Next:** [Starting Conversations & First Impressions at Scale](03_STARTING_CONVERSATIONS_AND_FIRST_IMPRESSIONS.md)
 
 **Cross-References:**
-- [Section 04: People — Judging Character and Intentions](../04_PEOPLE/09_judging_character_and_intentions.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 04: People — Judging Character and Intentions](../04_PEOPLE/09_judging_character_and_detecting_bad_intentions.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Connecting with Influential & High-Status People](09_CONNECTING_WITH_INFLUENTIAL_AND_HIGH_STATUS_PEOPLE.md)

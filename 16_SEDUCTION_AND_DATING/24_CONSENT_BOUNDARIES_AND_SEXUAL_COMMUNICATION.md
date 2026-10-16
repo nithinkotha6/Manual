@@ -138,5 +138,5 @@ Consent is a two-way street. A high-value man does not allow himself to be manip
 **Cross-References:**
 - [Sexual Confidence and Compatibility](22_SEXUAL_CONFIDENCE_AND_COMPATIBILITY.md)
 - [Personal Code: The Man in the Mirror](../13_PERSONAL_CODE/04_the_man_in_the_mirror.md)
-- [Street Smarts: Navigating Conflict](../03_STREET_SMARTS/02_recognizing_and_avoiding_trouble.md)
+- [Street Smarts: Navigating Conflict](../03_STREET_SMARTS/02_reading_environments.md)
 - [Case Studies: Boundaries and Red Flags](43_CASE_STUDIES_BOUNDARIES_AND_RED_FLAGS.md)

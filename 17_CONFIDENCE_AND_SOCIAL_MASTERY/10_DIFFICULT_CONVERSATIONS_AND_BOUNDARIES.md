@@ -107,7 +107,7 @@ When another person raises their voice, gestures wildly, or attempts to provoke 
 **Next:** [Real-World Case Studies](11_CASE_STUDIES.md)
 
 **Cross-References:**
-- [Section 03: Street Smarts — Managing Conflict](../03_STREET_SMARTS/02_recognizing_and_avoiding_trouble.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 03: Street Smarts — Managing Conflict](../03_STREET_SMARTS/02_reading_environments.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Section 16: Consent, Boundaries & Communication](../16_SEDUCTION_AND_DATING/24_CONSENT_BOUNDARIES_AND_SEXUAL_COMMUNICATION.md)
 - [The Conversation and Dialogue Library](12_CONVERSATION_AND_DIALOGUE_LIBRARY.md)

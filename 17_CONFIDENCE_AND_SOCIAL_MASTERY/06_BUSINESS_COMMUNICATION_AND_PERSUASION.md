@@ -155,7 +155,7 @@ A leader who takes radical, unhesitating ownership of mistakes earns ten times m
 **Next:** [Conversation Mastery](07_CONVERSATION_MASTERY.md)
 
 **Cross-References:**
-- [Section 05: Money — Negotiation and Value Creation](../05_MONEY/04_value_creation.md)
-- [Section 06: Work — High-Performance Habits](../06_WORK/02_high_performance_habits.md)
+- [Section 05: Money — Negotiation and Value Creation](../05_MONEY/06_spotting_and_capturing_opportunities.md)
+- [Section 06: Work — High-Performance Habits](../06_WORK/01_career_strategy.md)
 - [Section 11: Frameworks — Decision Frameworks](../11_FRAMEWORKS/02_decision_frameworks.md)
 - [Case Studies](11_CASE_STUDIES.md)

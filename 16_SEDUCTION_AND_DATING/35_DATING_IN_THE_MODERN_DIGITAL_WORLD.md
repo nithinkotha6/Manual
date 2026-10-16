@@ -135,7 +135,7 @@ In a world increasingly trapped behind glowing rectangles, **a grounded, real-wo
 **Next:** [Case Studies: First Impressions](36_CASE_STUDIES_FIRST_IMPRESSIONS.md)
 
 **Cross-References:**
-- [Digital Life: Online Privacy & Security](../08_DIGITAL/02_online_privacy_and_security.md)
-- [Digital Life: Information Diet](../08_DIGITAL/04_information_diet_and_media_literacy.md)
+- [Digital Life: Online Privacy & Security](../08_DIGITAL/01_digital_safety.md)
+- [Digital Life: Information Diet](../08_DIGITAL/02_information_hygiene.md)
 - [Hinge: Complete Playbook](10_HINGE_COMPLETE_PLAYBOOK.md)
 - [Meeting Women in Real Life](05_MEETING_WOMEN_IN_REAL_LIFE.md)

@@ -173,5 +173,5 @@ When the inner critic speaks, challenge it with precise cognitive pivots:
 **Cross-References:**
 - [Emotional Regulation](../02_MIND/05_emotional_regulation.md)
 - [Reading People](../03_STREET_SMARTS/03_reading_people.md)
-- [Managing Pressure](../14_RESILIENCE/04_managing_pressure.md)
+- [Managing Pressure](../02_MIND/05_emotional_regulation.md)
 - [Approaching Women and Starting Conversations](06_APPROACHING_WOMEN_AND_STARTING_CONVERSATIONS.md)

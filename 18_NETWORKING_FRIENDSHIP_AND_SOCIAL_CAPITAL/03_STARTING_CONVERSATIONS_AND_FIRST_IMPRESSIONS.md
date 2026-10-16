@@ -152,7 +152,7 @@ Never trap someone in an endless, dying conversation. Exit when energy is at its
 **Next:** [Making People Interested in Knowing You](04_MAKING_PEOPLE_INTERESTED_IN_KNOWING_YOU.md)
 
 **Cross-References:**
-- [Section 04: People — First Impressions](../04_PEOPLE/02_first_impressions.md)
+- [Section 04: People — First Impressions](../04_PEOPLE/01_trust_and_verification.md)
 - [Section 17: Conversation Mastery](../17_CONFIDENCE_AND_SOCIAL_MASTERY/07_CONVERSATION_MASTERY.md)
 - [What to Say: Event Starters & Scripts](05_WHAT_TO_SAY_EVENT_STARTERS_AND_SCRIPTS.md)
 - [Following Up & Staying Connected](07_FOLLOWING_UP_AND_STAYING_CONNECTED.md)

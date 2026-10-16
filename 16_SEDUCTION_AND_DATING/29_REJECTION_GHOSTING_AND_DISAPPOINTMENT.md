@@ -136,5 +136,5 @@ This is the coward's shield. Cynicism allows a man to give up on self-improvemen
 **Cross-References:**
 - [Emotional Regulation](../02_MIND/05_emotional_regulation.md)
 - [Heartbreak, Detachment, and Rebuilding](../07_RELATIONSHIPS/09_heartbreak_detachment_and_rebuilding.md)
-- [Managing Pressure](../14_RESILIENCE/04_managing_pressure.md)
+- [Managing Pressure](../02_MIND/05_emotional_regulation.md)
 - [Case Studies: Rejection and Ghosting](42_CASE_STUDIES_REJECTION_AND_GHOSTING.md)

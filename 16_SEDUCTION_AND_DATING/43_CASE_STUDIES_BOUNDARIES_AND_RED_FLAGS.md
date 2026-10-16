@@ -105,5 +105,5 @@ When Rachel texted two days later asking to hang out, David replied:
 **Cross-References:**
 - [Vetting Compatibility and Red Flags](28_VETTING_COMPATIBILITY_AND_RED_FLAGS.md)
 - [Navigating Difficult Archetypes](../07_RELATIONSHIPS/07_navigating_difficult_archetypes_and_red_flags.md)
-- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_discipline_and_standards.md)
+- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_rules_for_living.md)
 - [Street Smarts: Reading People](../03_STREET_SMARTS/03_reading_people.md)

@@ -112,5 +112,5 @@ When you lead with clarity, you eliminate the constant anxiety that plagues mode
 **Cross-References:**
 - [Power Dynamics, Seduction, and Soft Power](../07_RELATIONSHIPS/06_power_dynamics_seduction_and_soft_power.md)
 - [Reading People](../03_STREET_SMARTS/03_reading_people.md)
-- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_discipline_and_standards.md)
+- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_rules_for_living.md)
 - [Case Studies: Relationship Leadership](44_CASE_STUDIES_RELATIONSHIP_LEADERSHIP.md)

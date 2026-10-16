@@ -138,7 +138,7 @@ Spend 20 minutes every Sunday morning reviewing your sheet and sending two thoug
 **Next:** [Professional Networking & Career Opportunities](08_PROFESSIONAL_NETWORKING_AND_CAREER_OPPORTUNITIES.md)
 
 **Cross-References:**
-- [Section 08: Digital Life — Personal Knowledge Systems](../08_DIGITAL/05_personal_knowledge_management.md)
+- [Section 08: Digital Life — Personal Knowledge Systems](../08_DIGITAL/02_information_hygiene.md)
 - [Master Templates, Scripts & Frameworks](15_TEMPLATES_SCRIPTS_AND_ACTIONABLE_FRAMEWORKS.md)
 - [Keeping Relationships Alive & Lightweight Social Systems](11_KEEPING_RELATIONSHIPS_ALIVE_AND_LIGHTWEIGHT_SYSTEMS.md)
 - [The 30-Day Social Capital Builder Program](16_30_DAY_SOCIAL_CAPITAL_BUILDER_PROGRAM.md)

@@ -148,5 +148,5 @@ When you refuse to be humiliated by your own human flaws, **no one on earth can 
 **Cross-References:**
 - [Section 01: Foundations — Character Distinctions](../01_FOUNDATIONS/03_character_distinctions.md)
 - [Section 02: Mind — Emotional Regulation](../02_MIND/05_emotional_regulation.md)
-- [Section 13: Personal Code — Discipline and Standards](../13_PERSONAL_CODE/02_discipline_and_standards.md)
+- [Section 13: Personal Code — Discipline and Standards](../13_PERSONAL_CODE/02_rules_for_living.md)
 - [Practical Fieldwork Drills](13_PRACTICAL_EXERCISES_AND_FIELDWORK.md)

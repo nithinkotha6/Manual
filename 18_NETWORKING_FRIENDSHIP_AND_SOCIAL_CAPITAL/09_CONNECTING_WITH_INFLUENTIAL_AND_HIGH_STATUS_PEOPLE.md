@@ -129,6 +129,6 @@ Do not take it personally. High-status people receive hundreds of requests daily
 
 **Cross-References:**
 - [Section 04: People — Applied Psychology Masterclass](../04_PEOPLE/10_applied_psychology_masterclass.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Section 17: Talking to Men](../17_CONFIDENCE_AND_SOCIAL_MASTERY/02_TALKING_TO_MEN.md)
 - [Master Templates, Scripts & Frameworks](15_TEMPLATES_SCRIPTS_AND_ACTIONABLE_FRAMEWORKS.md)

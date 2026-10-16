@@ -118,6 +118,6 @@ Simple, warm, grounded in shared history.
 **Next:** [Keeping Relationships Alive & Lightweight Social Systems](11_KEEPING_RELATIONSHIPS_ALIVE_AND_LIGHTWEIGHT_SYSTEMS.md)
 
 **Cross-References:**
-- [Section 08: Digital Life — Online Privacy & Security](../08_DIGITAL/02_online_privacy_and_security.md)
+- [Section 08: Digital Life — Online Privacy & Security](../08_DIGITAL/01_digital_safety.md)
 - [Professional Networking & Career Opportunities](08_PROFESSIONAL_NETWORKING_AND_CAREER_OPPORTUNITIES.md)
 - [Master Templates, Scripts & Frameworks](15_TEMPLATES_SCRIPTS_AND_ACTIONABLE_FRAMEWORKS.md)

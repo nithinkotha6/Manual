@@ -164,5 +164,5 @@ If severe sexual incompatibility exists despite honest communication, it will in
 **Cross-References:**
 - [Consent, Boundaries, and Sexual Communication](24_CONSENT_BOUNDARIES_AND_SEXUAL_COMMUNICATION.md)
 - [Romantic Tension and Chemistry](21_ROMANTIC_TENSION_AND_CHEMISTRY.md)
-- [Managing Pressure](../14_RESILIENCE/04_managing_pressure.md)
+- [Managing Pressure](../02_MIND/05_emotional_regulation.md)
 - [Gym, Strength, and Conditioning](../15_PHYSICAL_MASTERY/02_gym_strength_and_athletic_conditioning.md)

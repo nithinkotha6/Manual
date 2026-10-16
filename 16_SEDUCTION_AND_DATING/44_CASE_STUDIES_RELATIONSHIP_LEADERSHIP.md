@@ -106,5 +106,5 @@ The group erupts in laughter. Sarah blushes, smiles radiantly, and leans her hea
 **Cross-References:**
 - [Relationship Leadership and Soft Power](26_RELATIONSHIP_LEADERSHIP_AND_SOFT_POWER.md)
 - [Power Dynamics, Seduction, and Soft Power](../07_RELATIONSHIPS/06_power_dynamics_seduction_and_soft_power.md)
-- [Managing Pressure](../14_RESILIENCE/04_managing_pressure.md)
+- [Managing Pressure](../02_MIND/05_emotional_regulation.md)
 - [Emotional Regulation](../02_MIND/05_emotional_regulation.md)

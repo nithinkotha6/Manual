@@ -139,7 +139,7 @@ Do not give her the satisfaction of seeing you bleed. Move directly into your tr
 **Next:** [Personal Style, Grooming, and Presentation](34_PERSONAL_STYLE_GROOMING_AND_PRESENTATION.md)
 
 **Cross-References:**
-- [Street Smarts: Navigating Conflict](../03_STREET_SMARTS/02_recognizing_and_avoiding_trouble.md)
+- [Street Smarts: Navigating Conflict](../03_STREET_SMARTS/02_reading_environments.md)
 - [Navigating Difficult Archetypes](../07_RELATIONSHIPS/07_navigating_difficult_archetypes_and_red_flags.md)
 - [Heartbreak, Detachment, and Rebuilding](../07_RELATIONSHIPS/09_heartbreak_detachment_and_rebuilding.md)
 - [Case Studies: Difficult Dating Situations](45_CASE_STUDIES_DIFFICULT_DATING_SITUATIONS.md)

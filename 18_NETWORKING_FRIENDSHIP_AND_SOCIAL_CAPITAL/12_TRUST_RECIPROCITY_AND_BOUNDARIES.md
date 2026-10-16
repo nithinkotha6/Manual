@@ -136,6 +136,6 @@ Be patient with friends navigating storms; be ruthless with people who treat you
 **Next:** [Social Confidence & Group Dynamics](13_SOCIAL_CONFIDENCE_AND_GROUP_DYNAMICS.md)
 
 **Cross-References:**
-- [Section 04: People — Judging Character and Intentions](../04_PEOPLE/09_judging_character_and_intentions.md)
+- [Section 04: People — Judging Character and Intentions](../04_PEOPLE/09_judging_character_and_detecting_bad_intentions.md)
 - [Section 07: Relationships — Loyalty and Betrayal](../07_RELATIONSHIPS/04_loyalty_and_betrayal.md)
 - [Section 17: Difficult Conversations & Boundaries](../17_CONFIDENCE_AND_SOCIAL_MASTERY/10_DIFFICULT_CONVERSATIONS_AND_BOUNDARIES.md)

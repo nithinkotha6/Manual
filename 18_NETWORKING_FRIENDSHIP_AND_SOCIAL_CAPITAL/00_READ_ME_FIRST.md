@@ -69,6 +69,6 @@ This curriculum teaches the sovereign alternative: **Relationship-Building Throu
 
 **Master Cross-References:**
 - [Section 04: People — Applied Psychology Masterclass](../04_PEOPLE/10_applied_psychology_masterclass.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Section 07: Relationships — Friendship](../07_RELATIONSHIPS/01_friendship.md)
 - [Section 17: Confidence & Social Mastery](../17_CONFIDENCE_AND_SOCIAL_MASTERY/00_READ_ME_FIRST.md)

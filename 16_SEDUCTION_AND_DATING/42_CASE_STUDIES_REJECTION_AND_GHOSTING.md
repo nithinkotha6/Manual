@@ -108,4 +108,4 @@ Nathan did not re-pursue romance (he had already moved on), but he left the inte
 - [Rejection, Ghosting, and Disappointment](29_REJECTION_GHOSTING_AND_DISAPPOINTMENT.md)
 - [Emotional Regulation](../02_MIND/05_emotional_regulation.md)
 - [Personal Code: The Man in the Mirror](../13_PERSONAL_CODE/04_the_man_in_the_mirror.md)
-- [Managing Pressure](../14_RESILIENCE/04_managing_pressure.md)
+- [Managing Pressure](../02_MIND/05_emotional_regulation.md)

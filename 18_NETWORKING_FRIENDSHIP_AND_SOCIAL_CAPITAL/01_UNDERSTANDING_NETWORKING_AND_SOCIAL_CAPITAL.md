@@ -118,7 +118,7 @@ When you master these four currencies, you will never walk into a room empty-han
 **Next:** [Finding the Right People & Environments](02_FINDING_THE_RIGHT_PEOPLE_AND_ENVIRONMENTS.md)
 
 **Cross-References:**
-- [Section 04: People — Building Alliances](../04_PEOPLE/08_building_alliances.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 04: People — Building Alliances](../04_PEOPLE/08_strategic_networking_and_relationship_stewardship.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Section 07: Relationships — Friendship](../07_RELATIONSHIPS/01_friendship.md)
 - [Trust, Reciprocity & Boundaries](12_TRUST_RECIPROCITY_AND_BOUNDARIES.md)

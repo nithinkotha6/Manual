@@ -131,5 +131,5 @@ You become the average of the five men you spend the most time with. If your cir
 **Cross-References:**
 - [Section 07: Relationships — Friendship](../07_RELATIONSHIPS/01_friendship.md)
 - [Section 03: Street Smarts — Reading People](../03_STREET_SMARTS/03_reading_people.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
 - [Difficult Conversations and Boundaries](10_DIFFICULT_CONVERSATIONS_AND_BOUNDARIES.md)

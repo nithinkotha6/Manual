@@ -94,7 +94,7 @@ For deeper study across evolutionary psychology, relational dynamics, and commun
 
 Connect Section XVI with the broader Life Manual:
 
-- **For Mindset & Emotional Grounding:** Read [Section 02: Mind](../02_MIND/05_emotional_regulation.md) and [Section 14: Resilience](../14_RESILIENCE/04_managing_pressure.md).
+- **For Mindset & Emotional Grounding:** Read [Section 02: Mind](../02_MIND/05_emotional_regulation.md) and [Section 14: Resilience](../02_MIND/05_emotional_regulation.md).
 - **For Social Awareness & Reading People:** Read [Section 03: Street Smarts](../03_STREET_SMARTS/03_reading_people.md) and [Section 04: People](../04_PEOPLE/10_applied_psychology_masterclass.md).
 - **For Marriage, Long-Term Love, & Family:** Read [Section 07: Relationships](../07_RELATIONSHIPS/08_marriage_wife_and_fatherhood.md).
 - **For Physical Mastery & Fitness:** Read [Section 15: Physical Mastery](../15_PHYSICAL_MASTERY/02_gym_strength_and_athletic_conditioning.md).

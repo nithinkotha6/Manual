@@ -128,7 +128,7 @@ Dating in the professional sphere carries catastrophic risk if mismanaged:
 **Next:** [Business Communication, Pitching & Persuasion](06_BUSINESS_COMMUNICATION_AND_PERSUASION.md)
 
 **Cross-References:**
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
-- [Section 06: Work — High-Performance Habits](../06_WORK/02_high_performance_habits.md)
-- [Section 06: Work — Salary and Promotion](../06_WORK/06_salary_and_promotion.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
+- [Section 06: Work — High-Performance Habits](../06_WORK/01_career_strategy.md)
+- [Section 06: Work — Salary and Promotion](../06_WORK/03_negotiation.md)
 - [Difficult Conversations and Boundaries](10_DIFFICULT_CONVERSATIONS_AND_BOUNDARIES.md)

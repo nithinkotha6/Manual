@@ -148,4 +148,4 @@
 - [Practical Exercises and Fieldwork](49_PRACTICAL_EXERCISES_AND_FIELDWORK.md)
 - [Becoming a Man Women Find Attractive](02_BECOMING_A_MAN_WOMEN_FIND_ATTRACTIVE.md)
 - [First Date Masterclass](19_FIRST_DATE_MASTERCLASS.md)
-- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_discipline_and_standards.md)
+- [Personal Code: Discipline and Standards](../13_PERSONAL_CODE/02_rules_for_living.md)

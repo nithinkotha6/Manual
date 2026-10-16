@@ -134,7 +134,7 @@ Maintain relationships across company boundaries, and within ten years you will 
 **Next:** [Connecting with Influential & High-Status People](09_CONNECTING_WITH_INFLUENTIAL_AND_HIGH_STATUS_PEOPLE.md)
 
 **Cross-References:**
-- [Section 06: Work — High-Performance Habits](../06_WORK/02_high_performance_habits.md)
-- [Section 06: Work — Workplace Politics](../06_WORK/04_workplace_politics.md)
-- [Section 06: Work — Salary and Promotion](../06_WORK/06_salary_and_promotion.md)
+- [Section 06: Work — High-Performance Habits](../06_WORK/01_career_strategy.md)
+- [Section 06: Work — Workplace Politics](../06_WORK/02_workplace_dynamics.md)
+- [Section 06: Work — Salary and Promotion](../06_WORK/03_negotiation.md)
 - [Digital Networking & LinkedIn Mastery](10_DIGITAL_NETWORKING_AND_LINKEDIN_MASTERY.md)
