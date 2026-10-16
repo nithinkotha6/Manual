@@ -199,6 +199,72 @@ A man who is:
 - [Body, Vitality, Hormones, and Longevity](15_PHYSICAL_MASTERY/04_body_vitality_hormones_and_longevity.md)
 - [Physical Mastery Case Studies and Tactical Scenarios](15_PHYSICAL_MASTERY/05_case_studies.md)
 
+### XVI. Seduction & Modern Dating — Attraction, Confidence, Chemistry, and Leadership
+*The complete standalone curriculum on meeting women, attraction, dating apps, texting, date execution, sexual chemistry, and relationship leadership.*
+
+- [Orientation & Curriculum Guide](16_SEDUCTION_AND_DATING/00_READ_ME_FIRST.md)
+- **Foundations of Attraction:**
+  - [The Foundations of Attraction](16_SEDUCTION_AND_DATING/01_THE_FOUNDATIONS_OF_ATTRACTION.md)
+  - [Becoming a Man Women Find Attractive](16_SEDUCTION_AND_DATING/02_BECOMING_A_MAN_WOMEN_FIND_ATTRACTIVE.md)
+  - [Confidence and Social Fear](16_SEDUCTION_AND_DATING/03_CONFIDENCE_AND_SOCIAL_FEAR.md)
+  - [Body Language and Nonverbal Communication](16_SEDUCTION_AND_DATING/04_BODY_LANGUAGE_AND_NONVERBAL_COMMUNICATION.md)
+- **Meeting & Approaching:**
+  - [Meeting Women in Real Life](16_SEDUCTION_AND_DATING/05_MEETING_WOMEN_IN_REAL_LIFE.md)
+  - [Approaching Women and Starting Conversations](16_SEDUCTION_AND_DATING/06_APPROACHING_WOMEN_AND_STARTING_CONVERSATIONS.md)
+  - [Conversation and Social Charisma](16_SEDUCTION_AND_DATING/07_CONVERSATION_AND_SOCIAL_CHARISMA.md)
+  - [Flirting and Playful Banter](16_SEDUCTION_AND_DATING/08_FLIRTING_AND_PLAYFUL_BANTER.md)
+  - [Reading Interest and Reciprocity](16_SEDUCTION_AND_DATING/09_READING_INTEREST_AND_RECIPROCITY.md)
+- **Dating Apps (Hinge & Bumble):**
+  - [Hinge: Complete Playbook](16_SEDUCTION_AND_DATING/10_HINGE_COMPLETE_PLAYBOOK.md)
+  - [Bumble: Complete Playbook](16_SEDUCTION_AND_DATING/11_BUMBLE_COMPLETE_PLAYBOOK.md)
+  - [Dating Profile Photography](16_SEDUCTION_AND_DATING/12_DATING_PROFILE_PHOTOGRAPHY.md)
+  - [Bios, Prompts, and Profile Optimization](16_SEDUCTION_AND_DATING/13_BIOS_PROMPTS_AND_PROFILE_OPTIMIZATION.md)
+  - [Matching and First Messages](16_SEDUCTION_AND_DATING/14_MATCHING_AND_FIRST_MESSAGES.md)
+- **Texting Mastery:**
+  - [Texting Masterclass](16_SEDUCTION_AND_DATING/15_TEXTING_MASTERCLASS.md)
+  - [Texting Failures and Recovery](16_SEDUCTION_AND_DATING/16_TEXTING_FAILURES_AND_RECOVERY.md)
+  - [Moving from Text to a Date](16_SEDUCTION_AND_DATING/17_MOVING_FROM_TEXT_TO_A_DATE.md)
+- **Date Execution & Intimacy:**
+  - [Planning and Leading Dates](16_SEDUCTION_AND_DATING/18_PLANNING_AND_LEADING_DATES.md)
+  - [First Date Masterclass](16_SEDUCTION_AND_DATING/19_FIRST_DATE_MASTERCLASS.md)
+  - [Second Dates and Building Momentum](16_SEDUCTION_AND_DATING/20_SECOND_DATES_AND_BUILDING_MOMENTUM.md)
+  - [Romantic Tension and Chemistry](16_SEDUCTION_AND_DATING/21_ROMANTIC_TENSION_AND_CHEMISTRY.md)
+  - [Sexual Confidence and Compatibility](16_SEDUCTION_AND_DATING/22_SEXUAL_CONFIDENCE_AND_COMPATIBILITY.md)
+- **Relationship Navigation & Vetting:**
+  - [Casual Dating, Flings, and Hookups](16_SEDUCTION_AND_DATING/23_CASUAL_DATING_FLINGS_AND_HOOKUPS.md)
+  - [Consent, Boundaries, and Sexual Communication](16_SEDUCTION_AND_DATING/24_CONSENT_BOUNDARIES_AND_SEXUAL_COMMUNICATION.md)
+  - [Emotional Availability and Attachment](16_SEDUCTION_AND_DATING/25_EMOTIONAL_AVAILABILITY_AND_ATTACHMENT.md)
+  - [Relationship Leadership and Soft Power](16_SEDUCTION_AND_DATING/26_RELATIONSHIP_LEADERSHIP_AND_SOFT_POWER.md)
+  - [Making Dating Intentions Clear](16_SEDUCTION_AND_DATING/27_MAKING_DATING_INTENTIONS_CLEAR.md)
+  - [Vetting Compatibility and Red Flags](16_SEDUCTION_AND_DATING/28_VETTING_COMPATIBILITY_AND_RED_FLAGS.md)
+- **Handling Adversity & Modern Dynamics:**
+  - [Rejection, Ghosting, and Disappointment](16_SEDUCTION_AND_DATING/29_REJECTION_GHOSTING_AND_DISAPPOINTMENT.md)
+  - [Dating Multiple People Ethically](16_SEDUCTION_AND_DATING/30_DATING_MULTIPLE_PEOPLE_ETHICALLY.md)
+  - [Common Dating Mistakes](16_SEDUCTION_AND_DATING/31_COMMON_DATING_MISTAKES.md)
+  - [Long-Term Attraction and Romance](16_SEDUCTION_AND_DATING/32_LONG_TERM_ATTRACTION_AND_ROMANCE.md)
+  - [Difficult Dating Situations](16_SEDUCTION_AND_DATING/33_DIFFICULT_DATING_SITUATIONS.md)
+  - [Personal Style, Grooming, and Presentation](16_SEDUCTION_AND_DATING/34_PERSONAL_STYLE_GROOMING_AND_PRESENTATION.md)
+  - [Dating in the Modern Digital World](16_SEDUCTION_AND_DATING/35_DATING_IN_THE_MODERN_DIGITAL_WORLD.md)
+- **Case Studies (10 Tactical Files):**
+  - [Case Studies: First Impressions](16_SEDUCTION_AND_DATING/36_CASE_STUDIES_FIRST_IMPRESSIONS.md)
+  - [Case Studies: Hinge and Bumble](16_SEDUCTION_AND_DATING/37_CASE_STUDIES_HINGE_AND_BUMBLE.md)
+  - [Case Studies: Texting](16_SEDUCTION_AND_DATING/38_CASE_STUDIES_TEXTING.md)
+  - [Case Studies: First Dates](16_SEDUCTION_AND_DATING/39_CASE_STUDIES_FIRST_DATES.md)
+  - [Case Studies: Flirting and Chemistry](16_SEDUCTION_AND_DATING/40_CASE_STUDIES_FLIRTING_AND_CHEMISTRY.md)
+  - [Case Studies: Casual Dating and Hookups](16_SEDUCTION_AND_DATING/41_CASE_STUDIES_CASUAL_DATING_AND_HOOKUPS.md)
+  - [Case Studies: Rejection and Ghosting](16_SEDUCTION_AND_DATING/42_CASE_STUDIES_REJECTION_AND_GHOSTING.md)
+  - [Case Studies: Boundaries and Red Flags](16_SEDUCTION_AND_DATING/43_CASE_STUDIES_BOUNDARIES_AND_RED_FLAGS.md)
+  - [Case Studies: Relationship Leadership](16_SEDUCTION_AND_DATING/44_CASE_STUDIES_RELATIONSHIP_LEADERSHIP.md)
+  - [Case Studies: Difficult Dating Situations](16_SEDUCTION_AND_DATING/45_CASE_STUDIES_DIFFICULT_DATING_SITUATIONS.md)
+- **Reference Libraries, Decision Trees & Training:**
+  - [Conversation Example Library (80+ Scripts)](16_SEDUCTION_AND_DATING/46_CONVERSATION_EXAMPLE_LIBRARY.md)
+  - [Text Message Example Library (70+ Scripts)](16_SEDUCTION_AND_DATING/47_TEXT_MESSAGE_EXAMPLE_LIBRARY.md)
+  - [Dating Decision Trees](16_SEDUCTION_AND_DATING/48_DATING_DECISION_TREES.md)
+  - [Practical Exercises and Fieldwork](16_SEDUCTION_AND_DATING/49_PRACTICAL_EXERCISES_AND_FIELDWORK.md)
+  - [Dating Checklists and Quick Reference](16_SEDUCTION_AND_DATING/50_DATING_CHECKLISTS_AND_QUICK_REFERENCE.md)
+  - [30-Day Dating Improvement Plan](16_SEDUCTION_AND_DATING/51_30_DAY_DATING_IMPROVEMENT_PLAN.md)
+  - [Master Glossary and References](16_SEDUCTION_AND_DATING/52_MASTER_GLOSSARY_AND_REFERENCES.md)
+
 ---
 
 ## How to Use This Book
