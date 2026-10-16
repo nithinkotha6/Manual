@@ -265,6 +265,47 @@ A man who is:
   - [30-Day Dating Improvement Plan](16_SEDUCTION_AND_DATING/51_30_DAY_DATING_IMPROVEMENT_PLAN.md)
   - [Master Glossary and References](16_SEDUCTION_AND_DATING/52_MASTER_GLOSSARY_AND_REFERENCES.md)
 
+### XVII. Confidence & Social Mastery
+*Developing genuine internal confidence, poise under pressure, conversational presence, and mastery across men, women, romantic interests, executives, clients, and groups.*
+
+- [Orientation & Curriculum Guide](17_CONFIDENCE_AND_SOCIAL_MASTERY/00_READ_ME_FIRST.md)
+- [The Foundations of Confidence](17_CONFIDENCE_AND_SOCIAL_MASTERY/01_THE_FOUNDATIONS_OF_CONFIDENCE.md)
+- [Talking to Men: Camaraderie, Status, and Disagreement](17_CONFIDENCE_AND_SOCIAL_MASTERY/02_TALKING_TO_MEN.md)
+- [Talking to Women: Natural Presence, Wit, and Pedestal Removal](17_CONFIDENCE_AND_SOCIAL_MASTERY/03_TALKING_TO_WOMEN.md)
+- [Confidence in Modern Dating: Apps, Direct Asks, and Texting Calm](17_CONFIDENCE_AND_SOCIAL_MASTERY/04_CONFIDENCE_IN_MODERN_DATING.md)
+- [Office & Professional Confidence: Meetings, Leaders, and Boundaries](17_CONFIDENCE_AND_SOCIAL_MASTERY/05_OFFICE_AND_PROFESSIONAL_CONFIDENCE.md)
+- [Business Communication & Persuasion: Pitching, Negotiating, and Objections](17_CONFIDENCE_AND_SOCIAL_MASTERY/06_BUSINESS_COMMUNICATION_AND_PERSUASION.md)
+- [Conversation Mastery: Openers, Bridges, Storytelling, and Silence](17_CONFIDENCE_AND_SOCIAL_MASTERY/07_CONVERSATION_MASTERY.md)
+- [Body Language & Physical Presence: Posture, Voice, and Eye Contact](17_CONFIDENCE_AND_SOCIAL_MASTERY/08_BODY_LANGUAGE_AND_PHYSICAL_PRESENCE.md)
+- [Fear, Rejection & Emotional Resilience: Desensitization Protocols](17_CONFIDENCE_AND_SOCIAL_MASTERY/09_FEAR_REJECTION_AND_EMOTIONAL_RESILIENCE.md)
+- [Difficult Conversations & Boundaries: Saying No and Handling Conflict](17_CONFIDENCE_AND_SOCIAL_MASTERY/10_DIFFICULT_CONVERSATIONS_AND_BOUNDARIES.md)
+- [Real-World Case Studies](17_CONFIDENCE_AND_SOCIAL_MASTERY/11_CASE_STUDIES.md)
+- [Master Conversation & Dialogue Library (100 Contrasted Examples)](17_CONFIDENCE_AND_SOCIAL_MASTERY/12_CONVERSATION_AND_DIALOGUE_LIBRARY.md)
+- [Practical Exercises & Progressive Fieldwork](17_CONFIDENCE_AND_SOCIAL_MASTERY/13_PRACTICAL_EXERCISES_AND_FIELDWORK.md)
+- [The 30-Day Confidence Building Program](17_CONFIDENCE_AND_SOCIAL_MASTERY/14_30_DAY_CONFIDENCE_BUILDING_PROGRAM.md)
+- [Checklists and Quick-Reference Frameworks](17_CONFIDENCE_AND_SOCIAL_MASTERY/15_CHECKLISTS_AND_QUICK_REFERENCE.md)
+
+### XVIII. Networking, Friendship & Social Capital
+*Building a formidable network, meeting capable people, developing lifelong brotherhood, creating professional opportunities, and maintaining social capital without transactional manipulation.*
+
+- [Orientation & Curriculum Guide](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/00_READ_ME_FIRST.md)
+- [Understanding Networking & Social Capital: Systems vs Extraction](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/01_UNDERSTANDING_NETWORKING_AND_SOCIAL_CAPITAL.md)
+- [Finding the Right People & High-Yield Environments](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/02_FINDING_THE_RIGHT_PEOPLE_AND_ENVIRONMENTS.md)
+- [Starting Conversations & First Impressions at Scale](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/03_STARTING_CONVERSATIONS_AND_FIRST_IMPRESSIONS.md)
+- [Making People Interested in Knowing You: The Value Anchor](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/04_MAKING_PEOPLE_INTERESTED_IN_KNOWING_YOU.md)
+- [What to Say: Event Starters, Conversation Bridges & Exits](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/05_WHAT_TO_SAY_EVENT_STARTERS_AND_SCRIPTS.md)
+- [Building Friendships with Exceptional Men: Moving from Acquaintance to Brotherhood](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/06_BUILDING_FRIENDSHIPS_WITH_EXCEPTIONAL_PEOPLE.md)
+- [Following Up & Staying Connected: The Long-Term Nurture Engine](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/07_FOLLOWING_UP_AND_STAYING_CONNECTED.md)
+- [Professional Networking & Career Opportunities: Sponsors, Deals, and Referrals](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/08_PROFESSIONAL_NETWORKING_AND_CAREER_OPPORTUNITIES.md)
+- [Connecting with Influential & High-Status People](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/09_CONNECTING_WITH_INFLUENTIAL_AND_HIGH_STATUS_PEOPLE.md)
+- [Digital Networking & LinkedIn Mastery: Converting DMs to Real-World Allies](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/10_DIGITAL_NETWORKING_AND_LINKEDIN_MASTERY.md)
+- [Keeping Relationships Alive & Lightweight Social CRM Systems](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/11_KEEPING_RELATIONSHIPS_ALIVE_AND_LIGHTWEIGHT_SYSTEMS.md)
+- [Trust, Reciprocity & Boundaries: Spotting Parasites and Protecting Social Equity](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/12_TRUST_RECIPROCITY_AND_BOUNDARIES.md)
+- [Social Confidence & Group Dynamics: Entering Circles and Hosting Salons](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/13_SOCIAL_CONFIDENCE_AND_GROUP_DYNAMICS.md)
+- [Real-World Case Studies: Deep Network Breakdowns and Turnarounds](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/14_CASE_STUDIES.md)
+- [Master Templates, Scripts & Actionable Outreach Frameworks](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/15_TEMPLATES_SCRIPTS_AND_ACTIONABLE_FRAMEWORKS.md)
+- [The 30-Day Social Capital Builder Program](18_NETWORKING_FRIENDSHIP_AND_SOCIAL_CAPITAL/16_30_DAY_SOCIAL_CAPITAL_BUILDER_PROGRAM.md)
+
 ---
 
 ## How to Use This Book
