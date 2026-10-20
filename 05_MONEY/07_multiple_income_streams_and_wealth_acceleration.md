@@ -128,11 +128,78 @@ Building multiple income streams requires uncompromising time management. You do
 
 ---
 
+## 6. Blueprint: The Data Engineer Wealth Engine ($600K by 33, $1M by 36)
+
+### Your Specific Financial Roadmap
+At age 27, working as a Data Engineer specializing in Azure and Databricks with an AI touch, you possess one of the highest-leverage technical skill sets in modern tech. Achieving **$600,000 net worth by age 33** and **$1,000,000 by age 36** is mathematically straightforward with disciplined execution:
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                   THE 9-YEAR WEALTH ACCELERATION CURVE                  │
+│                                                                        │
+│  YEARS 27–29 (FOUNDATION):                                             │
+│  • Primary Income (Tier 1): $120k–$150k (Data Engineer)                │
+│  • Secondary Cash Flow: $15k–$25k (Weekend Photography & Audits)       │
+│  • Living Expenses: Capped at $42,000/yr ($3,500/mo)                   │
+│  • Liquid War Chest: $21,000 in HYSA (6-month buffer locked)           │
+│  • Annual Investment: $50,000–$65,000 into Index Funds (VOO/VTI)       │
+│  • Net Worth at 29: ~$150,000                                          │
+│                                                                        │
+│  YEARS 30–33 (SCALING & SENIOR/EM LEAP):                               │
+│  • Primary Income: $180k–$240k (Senior Lead / Eng Manager or Contract) │
+│  • Tier 2 Consulting: $30k–$50k (Databricks Optimization Retainers)    │
+│  • Annual Investment: $90,000–$120,000/yr + Compounding Growth         │
+│  • NET WORTH TARGET AT 33: $600,000+                                   │
+│                                                                        │
+│  YEARS 34–36 (THE MILLION-DOLLAR COMPOUNDING PHASE):                   │
+│  • Primary + Track B Consulting: $250k–$350k Total Comp                │
+│  • Investment Portfolio Returns: Capital compounding generates         │
+│    $45,000–$70,000/yr on autopilot without lifting a finger            │
+│  • NET WORTH TARGET AT 36: $1,000,000+ (SOVEREIGN MILESTONE)           │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 7. Activating the Dormant $7,000 Photography Asset
+
+You invested $7,000 in professional camera equipment that currently sits idle due to inertia, lack of sales confidence, and weekend doom-scrolling. 
+
+**This camera is not a hobby expense; it is a cash-generating production studio that can build your sales and persuasion skills from a 2/10 to an 8/10.**
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                 THE WEEKEND PHOTOGRAPHY MONETIZATION MAP               │
+│                                                                        │
+│  STAGE 1: HIGH-END REAL ESTATE & AIRBNB (Low Friction, No Pressure)   │
+│  • Target: Local realtors and luxury Airbnb hosts.                     │
+│  • Offer: 25 HDR interior/exterior photos with 24-hr turnaround.       │
+│  • Fee: $250–$450 per listing (Takes 90 minutes on Saturday morning).  │
+│  • Outcome: 4 shoots/month = $1,200–$1,800/mo extra cash.              │
+│                                                                        │
+│  STAGE 2: DESI COMMUNITY & CULTURAL EVENTS (High Ticket)               │
+│  • Target: Telugu and Indian community functions, pre-wedding shoots,  │
+│    half-saree functions, birthdays, and corporate dinners.             │
+│  • Advantage: Deep cultural familiarity with rituals and pacing.       │
+│  • Fee: $1,000–$2,500 per event day.                                  │
+│  • Outcome: 1–2 events/month = $2,000–$4,000/mo high-margin revenue.   │
+│                                                                        │
+│  STAGE 3: THE PSYCHOLOGICAL DIVIDEND                                   │
+│  • Obliterates weekend couch inertia, overeating, and doom-scrolling.  │
+│  • Forces real-world social interaction, direction, and communication. │
+│  • Teaches client pitching, contracts, and boundary enforcement.       │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
 **Previous:** [Spotting and Capturing Opportunities](06_spotting_and_capturing_opportunities.md)
 **Next:** [Money Case Studies and Tactical Scenarios](08_case_studies.md)
 
 **Related:**
 - [Financial Foundations](01_financial_foundations.md)
 - [Financial Judgment](02_financial_judgment.md)
+- [The Desi IT Corporate Battlefield](../06_WORK/07_desi_it_corporate_battlefield.md)
 - [Career Strategy](../06_WORK/01_career_strategy.md)
 - [Discipline and Responsibility](../14_RESILIENCE/02_discipline_and_responsibility.md)
+

@@ -26,6 +26,7 @@ Masterclass in frame control, seduction, vetting toxic archetypes, marriage, fat
 | [**08_marriage_wife_and_fatherhood.md**](08_marriage_wife_and_fatherhood.md) | **Marriage Wife And Fatherhood** | Choosing an aligned life partner, marital leadership, and raising strong children. |
 | [**09_heartbreak_detachment_and_rebuilding.md**](09_heartbreak_detachment_and_rebuilding.md) | **Heartbreak Detachment And Rebuilding** | Surviving divorce and breakups, emotional detachment, and rebuilding from scratch. |
 | [**10_case_studies.md**](10_case_studies.md) | **Case Studies** | Deep-dive relationship case studies and turnaround playbooks. |
+| [**11_arranged_marriage_evaluation_framework.md**](11_arranged_marriage_evaluation_framework.md) | **🆕 The 5-Meeting Arranged Marriage Evaluation Framework** | Telugu-calibrated arranged marriage vetting: 5-meeting pipeline, word-for-word questions, scorecard, and dealbreaker matrix. |
 
 ---
 

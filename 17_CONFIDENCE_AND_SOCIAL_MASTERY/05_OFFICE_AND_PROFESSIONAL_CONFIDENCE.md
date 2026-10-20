@@ -124,6 +124,36 @@ Dating in the professional sphere carries catastrophic risk if mismanaged:
 
 ---
 
+## The Desi IT Survival Addendum: Your Specific Corporate Battlefield
+
+### The Credit-Theft Defense Protocol
+
+Your reality: You are the best engineer on your team. Non-standard, creative work gets "casually" handed to you by Desi managers and leads. You execute brilliantly. They present it as their achievement.
+
+**The 3-Move Counter-Strategy:**
+
+1. **The Documentation Pre-Empt:** Before starting any creative or high-visibility task, send an email to your manager AND their manager: *"Starting work on [specific task]. Here's my initial approach and timeline."* This timestamps your ownership.
+
+2. **The Demo Grab:** When delivering the work, immediately volunteer to present it: *"Since I built the architecture, I should walk the stakeholders through the technical decisions directly. That way they can ask real-time questions."*
+
+3. **The Skip-Level Investment:** Build a professional relationship with your manager's manager. Have coffee once a month. Share your career goals. When they already know your name and capabilities, your manager cannot erase you from the narrative.
+
+*(See full tactical guide: [The Desi IT Corporate Battlefield](../06_WORK/07_desi_it_corporate_battlefield.md))*
+
+### The Over-Explaining Kill Switch
+
+Your specific pattern as a Data Engineer speaking to non-technical stakeholders:
+
+**The Rule:** Every update follows the **HEN Formula** (Headline → Evidence → Next Step):
+
+❌ *"So basically I was looking at the Databricks notebook and the cluster was timing out because the autoscaling was misconfigured and the Delta table needed optimization and I also ran vacuum and repartitioned and..."*
+
+✅ *"Pipeline performance issue resolved. Root cause: cluster misconfiguration. Pipeline runs 4x faster now. I'll close the ticket by EOD."*
+
+**Practice:** Before every meeting, write 3 key points in 1 sentence each. Read them once. This eliminates real-time sentence construction anxiety and kills the over-explaining reflex.
+
+---
+
 **Previous:** [Confidence in Modern Dating](04_CONFIDENCE_IN_MODERN_DATING.md)
 **Next:** [Business Communication, Pitching & Persuasion](06_BUSINESS_COMMUNICATION_AND_PERSUASION.md)
 

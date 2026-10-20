@@ -130,6 +130,44 @@ This is the coward's shield. Cynicism allows a man to give up on self-improvemen
 
 ---
 
+## Your Specific Rejection Patterns: Honest Self-Assessment
+
+### Pattern 1: The "Pissed Off Reschedule Demand"
+When a woman cancels plans or gives low-effort replies, your instinct is to get angry and immediately demand clarity: *"Why? When can we reschedule?"*
+
+You've admitted: *"I literally asked her to come and meet even if she was busy."*
+
+```
+┌──────────────────────────────────────┬──────────────────────────────────────┐
+│     YOUR CURRENT REACTION            │     THE SOVEREIGN RESPONSE           │
+├──────────────────────────────────────┼──────────────────────────────────────┤
+│ Gets pissed. Demands an explanation. │ "No worries at all. Let me know when │
+│ Pushes to reschedule immediately.    │ your schedule clears up."            │
+│ Asks her to come even when she said  │                                      │
+│ she's busy.                          │ Then: ZERO follow-up for 5-7 days.   │
+│                                      │ She knows you're interested. If she  │
+│ Result: She feels pressured, cornered│ wants to see you, she will reach out.│
+│ and loses attraction for the man who │                                      │
+│ can't handle a simple "no."          │ Result: She respects your composure  │
+│                                      │ and prioritizes rescheduling.        │
+└──────────────────────────────────────┴──────────────────────────────────────┘
+```
+
+### Pattern 2: The First Kiss Attachment Trap
+Date 4 was your first kiss. Your first physical intimacy. This created an emotional bond of disproportionate depth — which is completely normal. But it made her slow replies feel like existential threats rather than the mundane reality of a busy woman.
+
+**The Permanent Rule:** The intensity of your emotional investment should match the duration and depth of the connection. After 3-4 dates, you are in the **observation phase**, not the **commitment phase**. Guard your emotional energy accordingly.
+
+### Pattern 3: The Ghosting Boomerang
+You experienced ghosting from the other side too — you went dark for 21 days on a woman who cared about you, during a pregnancy scare. The result was devastating.
+
+**The Universal Law:** If you don't want to be ghosted, never ghost. If you need space, communicate it in one sentence:
+> *"Work hit a crisis. Need a few days to stabilize. Thinking of you."*
+
+That's 15 seconds. It preserves trust. It preserves attraction. It preserves your character.
+
+---
+
 **Previous:** [Vetting Compatibility and Red Flags](28_VETTING_COMPATIBILITY_AND_RED_FLAGS.md)
 **Next:** [Dating Multiple People Ethically](30_DATING_MULTIPLE_PEOPLE_ETHICALLY.md)
 

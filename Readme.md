@@ -40,6 +40,12 @@ A man who is:
 
 ---
 
+## Personal Calibration & Customization
+
+- 📋 **[Personal Calibration Questionnaire](00_PERSONAL_CALIBRATION_QUESTIONNAIRE.md)** — Comprehensive diagnostic intake covering cultural roots, family dynamics, corporate IT survival, modern Hinge dating, arranged marriage evaluation, and 10-year business ambitions to customize the entire manual to your life.
+
+---
+
 ## Navigation
 
 ### I. Foundations
@@ -110,6 +116,7 @@ A man who is:
 - [Reputation](06_WORK/04_reputation.md)
 - [When to Leave](06_WORK/05_when_to_leave.md)
 - [Work Case Studies and Tactical Scenarios](06_WORK/06_case_studies.md)
+- [🆕 The Desi IT Corporate Battlefield: Credit Wars, Over-Explaining & Executive Presence](06_WORK/07_desi_it_corporate_battlefield.md)
 
 ### VII. Relationships, Seduction & Family
 *Masterclass in frame control, seduction, vetting toxic archetypes, marriage, fatherhood, and heartbreak recovery.*
@@ -124,6 +131,7 @@ A man who is:
 - [Marriage, Wife, and Fatherhood](07_RELATIONSHIPS/08_marriage_wife_and_fatherhood.md)
 - [Heartbreak, Detachment, and Rebuilding](07_RELATIONSHIPS/09_heartbreak_detachment_and_rebuilding.md)
 - [Relationship Case Studies and Tactical Scenarios](07_RELATIONSHIPS/10_case_studies.md)
+- [🆕 The 5-Meeting Arranged Marriage Evaluation Framework](07_RELATIONSHIPS/11_arranged_marriage_evaluation_framework.md)
 
 ### VIII. Digital Life
 *How to protect yourself, your accounts, and your reputation in the digital realm.*

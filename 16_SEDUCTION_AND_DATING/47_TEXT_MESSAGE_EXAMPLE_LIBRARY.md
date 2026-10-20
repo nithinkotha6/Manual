@@ -102,6 +102,80 @@ Send 5–7 days after being left on read:
 
 ---
 
+## 8. Anxious Attachment Circuit Breakers (What NOT to Send & What to Do Instead)
+
+When she takes 6+ hours to reply and your chest tightens, causing the urge to double-text, send a meme/GIF, or demand a relationship audit:
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                   THE ANXIOUS TEXTING EMERGENCY FILTER                  │
+│                                                                        │
+│  URGE 1: "Hey, did you see my last text?" / "Are you mad at me?"      │
+│  REALITY: Destroys attraction. Signals low self-worth & desperation.   │
+│  ACTION: Put phone in another room. Go to gym for 45 minutes.          │
+│                                                                        │
+│  URGE 2: Sending a random funny GIF or Instagram meme to force a ping. │
+│  REALITY: Passive-aggressive fishing for validation. She knows.        │
+│  ACTION: Drink a tall glass of cold water. Do 20 pushups. Do not send. │
+│                                                                        │
+│  URGE 3: "I feel like you've been distant lately, is everything okay?" │
+│  REALITY: Smothers early-stage connections with heavy therapy talk.    │
+│  ACTION: Never audit a casual dating dynamic over text. Silence is ok. │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+### The 24-Hour Mirror Rule
+- If she takes 4 hours to reply with 1 sentence, do NOT reply in 45 seconds with 3 paragraphs.
+- Match her tempo and energy roughly 1:1. If her energy drops, pull your attention back completely.
+
+---
+
+## 9. Handling Last-Minute Flakes & Cancellations
+
+Your rule: When a woman flakes, you never get angry, plead, or demand an immediate reschedule. High-status men treat their time as precious.
+
+### Scenario A: She flakes WITH a specific reschedule offer
+- **Her:** *"I'm so sorry, work just blew up and I can't make tonight! Can we please do Thursday instead?"*
+- **Your Response:**
+  > *"No worries at all, work happens. Thursday at 7:30 works for me. See you then!"*
+
+### Scenario B: She flakes WITHOUT a reschedule offer
+- **Her:** *"Hey, something came up and I won't be able to make it tonight so sorry!"*
+- **❌ What Insecure Men Do:** *"Oh no! Why what happened? When are you free next? Can we meet later tonight even for 10 minutes?"*
+- **✅ Sovereign Response:**
+  > *"All good, hope everything gets handled. Let me know when your schedule clears up."*
+- **Follow-up Action:** Complete radio silence. Ball is entirely in her court. If she never reaches out, she was low interest and you saved $150 and 3 hours.
+
+---
+
+## 10. The Sunday Cutoff Clean Closure Template
+
+When a dynamic has faded into cold replies, confusion, or lingering awkwardness (e.g., following a crisis or miscommunication) and you need to close the chapter with total dignity:
+
+### The Dignity Release Text
+> *"Hey [Name], wanted to send a quick note. Loved meeting you and had some great moments together, but I think we're in different places right now. Wishing you the absolute best with [her new job / project]!"*
+
+**Rules for Delivery:**
+1. Send on Sunday afternoon.
+2. Turn off notifications for her thread.
+3. If she replies with a polite goodbye, react with a heart or thumbs-up and archive the chat.
+4. If she doesn't reply, do not follow up. The book is closed.
+
+---
+
+## 11. The Crisis Ping (Preventing Accidental Ghosting During Emergencies)
+
+When your personal life blows up (work access revoked, immigration crisis, family emergency) and you genuinely cannot engage socially, **send this ONE text within 24 hours to prevent traumatic misunderstanding**:
+
+> *"Hey [Name], having an acute work/personal fire drill right now that requires 100% of my bandwidth for the next few days. I'm safe, but I need to focus completely on resolving this. Will reconnect once the dust settles."*
+
+**Why this works:**
+- Takes 15 seconds to send.
+- Eliminates the fear of abandonment or silent ghosting.
+- Establishes a masculine boundary without emotional chaos.
+
+---
+
 **Previous:** [Conversation Example Library](46_CONVERSATION_EXAMPLE_LIBRARY.md)
 **Next:** [Dating Decision Trees](48_DATING_DECISION_TREES.md)
 
@@ -110,3 +184,5 @@ Send 5–7 days after being left on read:
 - [Texting Failures and Recovery](16_TEXTING_FAILURES_AND_RECOVERY.md)
 - [Moving from Text to a Date](17_MOVING_FROM_TEXT_TO_A_DATE.md)
 - [Case Studies: Texting](38_CASE_STUDIES_TEXTING.md)
+- [Case Studies: Difficult Dating Situations](45_CASE_STUDIES_DIFFICULT_DATING_SITUATIONS.md)
+

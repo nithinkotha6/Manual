@@ -22,6 +22,7 @@ How to navigate career, corporate politics, negotiation leverage, and strategic 
 | [**04_reputation.md**](04_reputation.md) | **Reputation** | Building an impenetrable reputation for integrity and relentless execution. |
 | [**05_when_to_leave.md**](05_when_to_leave.md) | **When To Leave** | Identifying toxic or dead-end environments and executing graceful exits. |
 | [**06_case_studies.md**](06_case_studies.md) | **Case Studies** | Executive power struggles, hostile management, and career turnaround cases. |
+| [**07_desi_it_corporate_battlefield.md**](07_desi_it_corporate_battlefield.md) | **🆕 The Desi IT Corporate Battlefield** | Credit-taking managers, over-explaining disease, executive communication, and Data Engineer → EM career path. |
 
 ---
 
