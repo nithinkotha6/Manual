@@ -82,7 +82,9 @@ A man who is:
 - [Common Scams and Cons](03_STREET_SMARTS/04_common_scams.md)
 - [Travel Safety](03_STREET_SMARTS/05_travel_safety.md)
 - [When Something Feels Wrong](03_STREET_SMARTS/06_when_something_feels_wrong.md)
-- [Street Smarts Case Studies and Tactical Scenarios](03_STREET_SMARTS/07_case_studies.md)
+- [Indian Street Smarts & Bureaucratic Navigation](03_STREET_SMARTS/07_indian_street_smarts_and_bureaucratic_navigation.md)
+- [Counter-Surveillance & Physical Evasion](03_STREET_SMARTS/08_counter_surveillance_and_physical_evasion.md)
+- [Street Smarts Case Studies and Tactical Scenarios](03_STREET_SMARTS/09_case_studies.md)
 
 ### IV. People & Applied Psychology
 *How to judge character, decipher hidden agendas, network with power, and defend against manipulation.*

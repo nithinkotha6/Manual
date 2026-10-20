@@ -4,25 +4,27 @@
 
 ---
 
-> *"Predators do not pick targets at random. They select people who look distracted, compliant, or naive. Move through the world with calibrated alertness."*
+> *"Predators do not pick targets at random. They select people who look distracted, compliant, or naive. Whether navigating an American city street or an Indian administrative office, move through the world with calibrated alertness, low-profile dignity, and sovereign situational mastery."*
 
 ---
 
 ## Overview
 
-How to read environments, people, and predatory situations in the real world.
+How to read physical environments, social dynamics, and predatory situations across both Western and Indian terrains. Master Cooper's color codes, the OODA loop, pre-attack indicators, Indian bureaucratic navigation, and counter-surveillance.
 
 ## Chapter Directory
 
 | File | Chapter Title | Core Focus |
 | :--- | :--- | :--- |
-| [**01_situational_awareness.md**](01_situational_awareness.md) | **Situational Awareness** | Cooper's color codes, environmental baseline establishment, and anomaly detection. |
-| [**02_reading_environments.md**](02_reading_environments.md) | **Reading Environments** | Physical exits, crowd density, power clusters, and social terrain analysis. |
-| [**03_reading_people.md**](03_reading_people.md) | **Reading People** | Micro-behaviors, vocal cadence, physical posture, and incongruence detection. |
-| [**04_common_scams.md**](04_common_scams.md) | **Common Scams** | Street cons, financial deception, fake emergencies, and social engineering. |
-| [**05_travel_safety.md**](05_travel_safety.md) | **Travel Safety** | Foreign territory security, transit protocols, and international solvency. |
-| [**06_when_something_feels_wrong.md**](06_when_something_feels_wrong.md) | **When Something Feels Wrong** | Biological intuition, subconscious warning bells, and tactical withdrawal. |
-| [**07_case_studies.md**](07_case_studies.md) | **Case Studies** | Real-world predatory street encounters, muggings, and smart evasions. |
+| [**01_situational_awareness.md**](01_situational_awareness.md) | **Situational Awareness** | Cooper's color codes, the OODA loop, transitional spaces, and Western vs. Indian crowd baselines. |
+| [**02_reading_environments.md**](02_reading_environments.md) | **Reading Environments** | Spatial layout, social hierarchies, Indian bureaucratic ecosystems, and mob psychology. |
+| [**03_reading_people.md**](03_reading_people.md) | **Reading People** | Behavioral congruence, pre-attack physical clusters, and Indian cultural manipulation archetypes. |
+| [**04_common_scams.md**](04_common_scams.md) | **Common Scams & Extortion Playbooks** | Global street cons, Indian "Digital Arrest" extortion, ancestral land grabs, and customs shakedowns. |
+| [**05_travel_safety.md**](05_travel_safety.md) | **Travel Safety** | Transnational security, high-value asset transit ($7k camera gear), and expat arrival protocols. |
+| [**06_when_something_feels_wrong.md**](06_when_something_feels_wrong.md) | **When Something Feels Wrong** | Biological intuition, Gavin de Becker's 7 PINS, and politeness deconditioning. |
+| [**07_indian_street_smarts_and_bureaucratic_navigation.md**](07_indian_street_smarts_and_bureaucratic_navigation.md) | **Indian Street Smarts & Bureaucracy** | Traffic police encounters, DigiLocker rules, NRI land defense (GPA traps), and RTI weaponization. |
+| [**08_counter_surveillance_and_physical_evasion.md**](08_counter_surveillance_and_physical_evasion.md) | **Counter-Surveillance & Evasion** | Detecting foot/vehicle tails, anti-cornering geometry, non-lethal tactical EDC, and the Sprint Doctrine. |
+| [**09_case_studies.md**](09_case_studies.md) | **Case Studies & Tactical Crucibles** | Classical street defense, airport customs shakedowns, ancestral land kabza defense, and field tables. |
 
 ---
 
