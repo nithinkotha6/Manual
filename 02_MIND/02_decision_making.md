@@ -1,14 +1,14 @@
-# Decision-Making Systems
+# Decision-Making Systems: Operational Protocols for High-Stakes Choices
 
 [← Back to Index](../00_INDEX.md)
 
 ---
 
-> *"A good decision is not one that produces a good outcome. It is one that was made with clear thinking, honest assessment, and proportional caution given the information available at the time."*
+> *"A good decision is not one that produces a good outcome. It is one that was made with clear thinking, honest assessment, and proportional caution given the information available at the time. Master the process, and the long-term mathematical distribution of your life will be extraordinary."*
 
 ---
 
-## The Core Framework
+## Part I: The Core Framework
 
 For any decision of consequence:
 
@@ -16,25 +16,25 @@ For any decision of consequence:
 Facts → Assumptions → Risks → Options → Safest Reasonable Choice → Action → Review
 ```
 
-### Step by Step
+### Step by Step:
 
-1. **Facts:** What do I actually know? What is verifiable? What have I directly observed or confirmed from reliable sources?
+1. **Facts:** What do I actually know? What is verifiable? What have I directly observed or confirmed from reliable sources? Strip away emotional adjectives and gossip.
 
 2. **Assumptions:** What am I filling in? What do I believe but have not verified? What am I taking for granted?
 
-3. **Risks:** What could go wrong? What is the worst realistic outcome? What is the probability and the severity?
+3. **Risks:** What could go wrong? What is the worst realistic outcome? What is the probability and the severity? Does this risk touch an absorbing barrier?
 
 4. **Options:** What are my choices? Include doing nothing. Include unconventional options. Include walking away.
 
 5. **Safest Reasonable Choice:** Not the safest possible choice (which is often inaction), but the choice that best balances opportunity with downside protection. The choice where you can live with the worst reasonable outcome.
 
-6. **Action:** Execute. Do not second-guess once you have decided, unless genuinely new information emerges.
+6. **Action:** Execute. Do not second-guess once you have decided, unless genuinely new empirical information emerges.
 
 7. **Review:** After the outcome is known, review your process. Not to punish yourself, but to improve. Was your information accurate? Were your assumptions correct? Did you miss something you could have caught?
 
 ---
 
-## Decision Categories
+## Part II: Decision Categories by Stake Level
 
 Not all decisions deserve the same process. Proportionality matters.
 
@@ -75,7 +75,7 @@ Not all decisions deserve the same process. Proportionality matters.
 *Physical danger, medical emergency, sudden financial crisis.*
 
 **Approach:**
-1. **Breathe.** One deep breath before acting. This is not wasted time — it prevents reactive mistakes.
+1. **Breathe.** One deep breath before acting. This prevents reactive panic.
 2. **Assess.** What is the immediate danger? What do I need to do in the next 60 seconds?
 3. **Act on the most critical priority first.** Not the most visible problem, but the most dangerous one.
 4. **Get help.** Emergencies rarely benefit from solo heroism. Call for help early.
@@ -100,7 +100,7 @@ Not all decisions deserve the same process. Proportionality matters.
 **Approach:**
 - Acknowledge the emotion. Name it. Do not pretend you are thinking clearly when you are not.
 - **Delay if possible.** Do not send the email. Do not make the phone call. Do not sign anything.
-- Ask: "Would I make this same decision if I were calm?" If the answer is uncertain, wait.
+- Ask: *"Would I make this same decision if I were calm?"* If the answer is uncertain, wait.
 - If you must act while emotional, act conservatively. Choose the option that is easiest to undo.
 
 **Rule:** Never make a permanent decision based on a temporary emotion.
@@ -121,47 +121,129 @@ See: [Conflict and De-escalation](../04_PEOPLE/05_conflict_and_deescalation.md)
 
 ---
 
-## Decision Principles
+## Part III: Classical Decision Principles & Traps
 
-### The Regret Minimization Test
-Ask: "When I am 80 years old, which choice will I regret less?" This tends to push you toward action on things that matter and away from action on things that do not.
+### The Regret Minimization Test (Jeff Bezos)
+Ask: *"When I am 80 years old looking back on my life, which choice will I regret less?"* This cuts through transient embarrassment, fear of social awkwardness, and status games.
 
 ### The Newspaper Test
-Ask: "Would I be comfortable if my decision and my reasoning were published in a newspaper?" This checks for ethical blind spots.
+Ask: *"Would I be comfortable if my decision and my reasoning were published on the front page of a newspaper?"* This immediately reveals ethical blind spots and rationalized shortcuts.
 
-### The Reversal Test
-Ask: "If I were in the other person's position, would I think this decision is fair?"
-
-### The Pre-Mortem
-Before executing a decision, imagine it has already failed. Ask: "What went wrong?" This reveals risks you might not have considered.
+### The Pre-Mortem (Gary Klein)
+Before executing a decision, assume it has failed catastrophically one year later. Ask: *"What went wrong? What warning signs did we ignore?"*
 
 ### The 10/10/10 Rule
-Ask: "How will I feel about this in 10 minutes? 10 months? 10 years?" This separates short-term emotional reactions from long-term consequences.
+Ask: *"How will I feel about this in 10 minutes? 10 months? 10 years?"* Never sacrifice a 10-year asset for a 10-minute dopamine spike.
 
 ### The Advisor Test
-Ask: "If my best friend were facing this decision and described my exact situation to me, what would I tell them?" We are often better at giving advice than taking it, because we can see others' situations without the emotional fog.
+Ask: *"If my best friend sat down in front of me and described my exact circumstances, what clear, objective advice would I give him?"*
+
+### Common Decision Errors to Avoid:
+1. **Deciding Not to Decide:** Inaction is a decision. Failing to choose is choosing the default option.
+2. **Deciding Based on Sunk Costs:** What you already invested is gone. Only future returns matter.
+3. **Deciding Based on Social Pressure:** Other people do not bear the consequences of your choices.
+4. **Deciding Too Quickly on Irreversible Choices:** Speed is a liability for Type 1 decisions.
+5. **Deciding Too Slowly on Reversible Choices:** Agonizing over Type 2 doors is cowardly avoidance.
 
 ---
 
-## Common Decision Errors
+## Part IV: Advanced Mathematical Models for Life Decisions
 
-### Deciding Not to Decide
-Inaction is a decision. Failing to choose is choosing the default option. Make sure the default is acceptable before you accept it.
+### 1. Type 1 vs. Type 2 Doors (One-Way vs. Two-Way Doors)
 
-### Deciding Based on Sunk Costs
-"I have already put three years into this relationship/job/project." Irrelevant. The question is whether the next three years will be good, not whether the last three were.
+```
+┌───────────────────────────────────────────────┬───────────────────────────────────────────────┐
+│         TYPE 1: ONE-WAY DOORS                 │          TYPE 2: TWO-WAY DOORS                │
+│             (Irreversible)                    │               (Reversible)                    │
+├───────────────────────────────────────────────┼───────────────────────────────────────────────┤
+│ • Getting married / having children           │ • Testing a new gym routine or diet           │
+│ • Signing a 30-year mortgage                  │ • Pitching a new freelance client             │
+│ • Quitting a stable H-1B sponsor job          │ • Asking an attractive woman out for drinks   │
+│ • Undergoing elective major surgery           │ • Deploying code to a staging environment     │
+│                                               │                                               │
+│ PROTOCOL:                                     │ PROTOCOL:                                     │
+│ • Slow, methodical deliberation               │ • High velocity (The 70% Information Rule)    │
+│ • Requires 80–90% verified information        │ • If reversible with trivial cost, decide in  │
+│ • Solicit devil's advocate reviews            │   under 5 minutes                             │
+│ • Sleep on it for 14 to 30 days minimum       │ • Learn from immediate empirical feedback     │
+└───────────────────────────────────────────────┴───────────────────────────────────────────────┘
+```
 
-### Deciding Based on Social Pressure
-"Everyone thinks I should..." is not a reason. Other people do not bear the consequences of your decisions. You do.
+### 2. Expected Value (EV) & Asymmetric Bets
 
-### Deciding Based on One Perspective
-No matter how smart you are, you have blind spots. Before making high-stakes decisions, expose your thinking to at least one person who will tell you the truth.
+Every major life choice possesses an Expected Value. You calculate this probabilistically:
 
-### Deciding Too Quickly on Irreversible Choices
-Speed is a virtue for reversible decisions. It is a liability for irreversible ones. Match your speed to the stakes.
+$$\text{Expected Value (EV)} = (P_{\text{win}} \times \text{Upside}) - (P_{\text{loss}} \times \text{Downside})$$
 
-### Deciding Too Slowly on Reversible Choices
-Perfectionism on low-stakes decisions wastes time and mental energy. Make the call and adjust as you learn.
+#### Asymmetric Risk Architecture:
+The sovereign man hunts for decisions with **asymmetric payoff structures**:
+- **Capped, Minimal Downside:** The cost of failure is a few hundred dollars, some awkwardness, or 10 hours of work.
+- **Uncapped, Massive Upside:** The reward for success is a six-figure income stream, elite health, a sovereign worldview, or a high-caliber life partner.
+
+```
+EXAMPLE A: Sending cold outreach for Databricks cloud optimization audits
+  • Downside: 5 hours of weekend time + mild rejection (Capped, near-zero cost).
+  • Upside: $4,000/month recurring retainer + new executive network (Massive, compounding).
+  • Decision: High positive EV. Execute aggressively.
+
+EXAMPLE B: Driving home after 4 beers to save $35 on an Uber
+  • Downside: DUI arrest, visa revocation, career destruction, killing someone (Catastrophic ruin).
+  • Upside: Saving $35 (Trivial).
+  • Decision: Pure mathematical lunacy. Negative EV of near-infinite scale.
+```
+
+### 3. Ergodicity & The Absorbing Barrier (Nassim Taleb)
+
+A process is **ergodic** if the average outcome of an entire group across one event matches the average outcome of a single individual over time. 
+Most life, financial, and legal systems are **non-ergodic**:
+
+- If 100 men play Russian Roulette once, 83.3% walk away with $1,000,000. The group average looks spectacular!
+- If ONE man plays Russian Roulette 6 times in a row, his mathematical probability of survival drops to zero.
+
+**The Absorbing Barrier:** An absorbing barrier is any event from which you cannot recover:
+1. **Death or permanent severe disability**
+2. **Criminal conviction or incarceration**
+3. **Immigration violation or permanent visa revocation**
+4. **Complete financial bankruptcy and total loss of emergency reserves**
+5. **Irreparable character/reputational destruction**
+
+**The Iron Rule of Ergodicity:** Never take a risk that touches an absorbing barrier, no matter how lucrative the paper upside appears. If you cannot survive the downside, the probability does not matter.
+
+---
+
+## Part V: Multi-Criteria Decision Matrix (The Crossroads Worksheet)
+
+When facing major life crossroads (e.g., *Option A: Stay at Current MNC Contractor Role* vs. *Option B: Move to Mid-Stage Tech Firm*), use a **Weighted Scoring Matrix** to eliminate emotional fog:
+
+| Strategic Criteria | Weight (1-10) | Option A: MNC Contractor | Option A Score | Option B: Mid-Stage Tech | Option B Score |
+|---|---|---|---|---|---|
+| **Downside Protection & Visa Stability** | 10 | 9 (Stable H-1B, reliable client) | 90 | 5 (Startup volatility, 1-yr runway) | 50 |
+| **Financial Compounding ($600k by 33)** | 9 | 7 ($125k base + $48k side retainers) | 63 | 9 ($165k base + equity) | 81 |
+| **Autonomy & Stress Level** | 8 | 8 (Predictable hours, time for gym) | 64 | 4 (60-hr weeks, high pressure) | 32 |
+| **Skill Mastery (Azure/AI Pipelines)** | 7 | 8 (Hands-on enterprise scale) | 56 | 8 (Modern stack, high ownership) | 56 |
+| **Personal Freedom (Dating/Hobbies/Camera)**| 6 | 8 (Weekends free for shoots & gym) | 48 | 3 (Weekend on-call rotations) | 18 |
+| **TOTAL WEIGHTED SCORE** | — | — | **321** | — | **237** |
+
+**How to Execute:**
+1. List your non-negotiable life criteria.
+2. Assign each criterion a weight from 1 (minor) to 10 (critical).
+3. Score each competing option from 1 to 10 on that criterion.
+4. Multiply score by weight and sum the totals.
+
+---
+
+## Part VI: The Post-Mortem and Outcome Bias Audit
+
+### The Poison of Outcome Bias
+- If you drive home drunk and make it home safely, that was still a **horrible decision**. You were simply saved by dumb luck.
+- If you conduct deep due diligence, maintain strict diversification, and an unforeseen regulatory ban drops your investment by 20%, that was still a **sound decision**.
+
+**Audit Protocol:**
+Every quarter, review your last 3 major decisions. Evaluate the **process**, not the result:
+1. *Did I identify the true first principles?*
+2. *Did I account for the absorbing barrier?*
+3. *Did I act based on data, or did I fold to fear and social approval?*
+4. *What information was knowable that I carelessly overlooked?*
 
 ---
 
@@ -169,6 +251,6 @@ Perfectionism on low-stakes decisions wastes time and mental energy. Make the ca
 **Next:** [Critical Thinking](03_critical_thinking.md)
 
 **Related:**
-- [Decision Frameworks](../11_FRAMEWORKS/02_decision_frameworks.md)
 - [Risk and Uncertainty](06_risk_and_uncertainty.md)
 - [Preparation vs. Overthinking](07_preparation_vs_overthinking.md)
+- [Decision Frameworks](../11_FRAMEWORKS/02_decision_frameworks.md)

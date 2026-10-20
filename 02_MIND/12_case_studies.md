@@ -171,12 +171,16 @@ When the next crisis arrives—whether a project reallocation, a difficult datin
 
 ---
 
-**Previous:** [Preparation vs. Overthinking](07_preparation_vs_overthinking.md)  
-**Next:** [How to Think](01_how_to_think.md)
+**Previous:** [Psychological Frame Control & Defense Against Manipulation](11_psychological_frame_control.md)  
+**Next:** [Master Index](../00_INDEX.md)
 
 **Cross-References & Direct Application:**
 - [Emotional Regulation & Acute Crisis Protocols](05_emotional_regulation.md)
 - [Decision-Making Systems](02_decision_making.md)
+- [Focus, Attention Economics & Digital Dopamine Detox](08_focus_and_attention_economics.md)
+- [Metacognition & Cultural Conditioning](09_metacognition_and_cultural_conditioning.md)
+- [Mental Toughness & Stress Inoculation](10_mental_toughness_and_stress_inoculation.md)
+- [Psychological Frame Control](11_psychological_frame_control.md)
 - [Foundations Case Studies & Personal Crucibles](../01_FOUNDATIONS/05_case_studies.md)
 - [Case Studies: Difficult Dating Situations](../16_SEDUCTION_AND_DATING/45_CASE_STUDIES_DIFFICULT_DATING_SITUATIONS.md)
 - [Multiple Income Streams & Wealth Acceleration](../05_MONEY/07_multiple_income_streams_and_wealth_acceleration.md)

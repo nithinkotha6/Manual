@@ -199,4 +199,4 @@ He is trying to make his poor planning your weekend emergency. He uses cultural 
 - [Office & Professional Confidence](../17_CONFIDENCE_AND_SOCIAL_MASTERY/05_OFFICE_AND_PROFESSIONAL_CONFIDENCE.md)
 - [Multiple Income Streams & Wealth Acceleration](../05_MONEY/07_multiple_income_streams_and_wealth_acceleration.md)
 - [Foundations Case Studies](../01_FOUNDATIONS/05_case_studies.md)
-- [Cognitive Sovereignty Under Pressure](../02_MIND/08_case_studies.md)
+- [Cognitive Sovereignty Under Pressure](../02_MIND/12_case_studies.md)

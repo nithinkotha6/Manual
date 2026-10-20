@@ -67,7 +67,11 @@ A man who is:
 - [Emotional Regulation](02_MIND/05_emotional_regulation.md)
 - [Risk and Uncertainty](02_MIND/06_risk_and_uncertainty.md)
 - [Preparation vs. Overthinking](02_MIND/07_preparation_vs_overthinking.md)
-- [Mind Case Studies and Tactical Scenarios](02_MIND/08_case_studies.md)
+- [Focus, Attention Economics & Digital Dopamine Detox](02_MIND/08_focus_and_attention_economics.md)
+- [Metacognition, Self-Talk & Deconstructing Cultural Conditioning](02_MIND/09_metacognition_and_cultural_conditioning.md)
+- [Mental Toughness, Stress Inoculation & Voluntary Hardship](02_MIND/10_mental_toughness_and_stress_inoculation.md)
+- [Psychological Frame Control & Defense Against Manipulation](02_MIND/11_psychological_frame_control.md)
+- [Mind Case Studies and Tactical Scenarios](02_MIND/12_case_studies.md)
 
 ### III. Street Smarts
 *How to read environments, people, and predatory situations in the real world.*
